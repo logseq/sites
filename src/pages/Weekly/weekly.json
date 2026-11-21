@@ -1,6 +1,73 @@
 {
   "weeks": [
     {
+      "weekStart": "2026-11-17",
+      "weekEnd": "2026-11-23",
+      "updatedAt": "2026-11-21T16:46:41Z",
+      "items": [
+        {
+          "title": "LUI reaches UX parity with master",
+          "summary": "The new LUI UI now matches master for sidebar, pages, assets, slash commands, autocomplete, copy/paste/undo and keyboard shortcuts.",
+          "link": "https://github.com/logseq/logseq/pull/14071",
+          "priority": 1
+        },
+        {
+          "title": "Native desktop moves to SDL3",
+          "summary": "The self-drawn desktop runs on SDL3 with precise pointer input, faster startup scheduling, and the old SwiftUI host removed.",
+          "link": "https://github.com/logseq/logseq/pull/14034",
+          "priority": 2
+        },
+        {
+          "title": "QuickJS SDK can edit the graph",
+          "summary": "QuickJS plugins gain typed editor writes, six captured editor reads, and portable batch block insertion through the same guarded path.",
+          "link": "https://github.com/logseq/logseq/pull/14018",
+          "priority": 3
+        },
+        {
+          "title": "Sync and download reliability",
+          "summary": "Sync replay recovers malformed refs, tag-table inserts reach the queue, self-hosted snapshots download, and download failures show in the UI.",
+          "link": "https://github.com/logseq/logseq/pull/14038",
+          "priority": 4
+        },
+        {
+          "title": "Editor fixes",
+          "summary": "Firefox block copy/cut works again, fast Enter/Backspace keeps the new block, late pastes are dropped safely, and outdent/list backspace behave.",
+          "link": "https://github.com/logseq/logseq/pull/13841",
+          "priority": 5
+        },
+        {
+          "title": "Filters, tables and properties",
+          "summary": "Flipping before/after and is/is-not filters keeps values, table search stays mounted, and property columns and truncation look cleaner.",
+          "link": "https://github.com/logseq/logseq/pull/13762",
+          "priority": 6
+        },
+        {
+          "title": "Files, assets and PDFs",
+          "summary": "file: links open and preview in Electron, non-PDF assets render as links, and the PDF toolbar wraps in narrow panes.",
+          "link": "https://github.com/logseq/logseq/pull/14068",
+          "priority": 7
+        },
+        {
+          "title": "Startup, journals and publishing",
+          "summary": "Desktop recovers when the last graph is gone, journal titles follow custom formats, and published pages render LaTeX.",
+          "link": "https://github.com/logseq/logseq/pull/14020",
+          "priority": 8
+        },
+        {
+          "title": "Slash commands and plugin SDK",
+          "summary": "Slash commands get Tab completion and group search; plugin SDK 0.3.6 refreshes bundled deps and fixes dependency cycles.",
+          "link": "https://github.com/logseq/logseq/pull/12592",
+          "priority": 9
+        },
+        {
+          "title": "Security updates and CI stability",
+          "summary": "Hono, minimatch and base-ui are updated, Maven deps are cached in CI, and several flaky E2E tests are fixed.",
+          "link": "https://github.com/logseq/logseq/pull/14051",
+          "priority": 10
+        }
+      ]
+    },
+    {
       "weekStart": "2026-11-10",
       "weekEnd": "2026-11-16",
       "updatedAt": "2026-11-14T16:53:39Z",
