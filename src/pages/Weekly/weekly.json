@@ -1,6 +1,73 @@
 {
   "weeks": [
     {
+      "weekStart": "2026-11-24",
+      "weekEnd": "2026-11-30",
+      "updatedAt": "2026-11-28T16:53:41Z",
+      "items": [
+        {
+          "title": "Native PDF viewer and annotations",
+          "summary": "PDFs open in a self-drawn viewer with navigation, zoom, and highlight or area annotations. macOS uses PDFKit; Linux and Windows load a bundled PDFium backend.",
+          "link": "https://github.com/logseq/logseq/pull/14117",
+          "priority": 1
+        },
+        {
+          "title": "Native audio, video, and image assets",
+          "summary": "Asset blocks play audio and video with seek controls, and still images decode WebP, HEIC, AVIF, and JPEG on more platforms.",
+          "link": "https://github.com/logseq/logseq/pull/14125",
+          "priority": 2
+        },
+        {
+          "title": "Iframe embeds and YouTube timestamps",
+          "summary": "Provider embeds render in native webview overlays, and YouTube timestamp links can seek the in-app player.",
+          "link": "https://github.com/logseq/logseq/pull/14182",
+          "priority": 3
+        },
+        {
+          "title": "Open native graphs in new windows",
+          "summary": "Open in new window launches another native process for a graph, sharing the db-worker. Graph deletion and recycle confirmation are more reliable too.",
+          "link": "https://github.com/logseq/logseq/pull/14112",
+          "priority": 4
+        },
+        {
+          "title": "Further native UX parity",
+          "summary": "Menus, references, overlays, sidebar, and editor UX keep lining up with master on the self-drawn desktop, including slash Query and paste caret behavior.",
+          "link": "https://github.com/logseq/logseq/pull/14111",
+          "priority": 5
+        },
+        {
+          "title": "Mobile push for graph discussions",
+          "summary": "Comments and reactions can notify graph members via APNs and FCM, with per-device preferences and author or preview details.",
+          "link": "https://github.com/logseq/logseq/pull/14103",
+          "priority": 6
+        },
+        {
+          "title": "Native calculator and code-block editing",
+          "summary": "Block code editors use a real native textarea, calculator results update as you type, and source fences keep their language headers when saved.",
+          "link": "https://github.com/logseq/logseq/pull/14130",
+          "priority": 7
+        },
+        {
+          "title": "Editor caret, Query, and math-pair fixes",
+          "summary": "Undo/redo and paste keep caret history, slash Query conversion is sturdier, and typing $ steps over an auto-inserted closer instead of adding another pair.",
+          "link": "https://github.com/logseq/logseq/pull/14095",
+          "priority": 8
+        },
+        {
+          "title": "Unpublish, flashcards, search, and i18n",
+          "summary": "Unpublish uses the stored URL and clears gone pages, flashcards shortcuts and tags stay hidden when the feature is off, search keeps title prefix matches, and locale dictionaries stay aligned.",
+          "link": "https://github.com/logseq/logseq/pull/13262",
+          "priority": 9
+        },
+        {
+          "title": "Desktop 2.0.3 and sync reliability",
+          "summary": "Desktop is bumped to 2.0.3. Sync replay stamps a single transaction, and user pages keep one created-by ref.",
+          "link": "https://github.com/logseq/logseq/pull/14141",
+          "priority": 10
+        }
+      ]
+    },
+    {
       "weekStart": "2026-11-17",
       "weekEnd": "2026-11-23",
       "updatedAt": "2026-11-21T16:46:41Z",
