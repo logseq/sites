@@ -1,6 +1,73 @@
 {
   "weeks": [
     {
+      "weekStart": "2026-12-01",
+      "weekEnd": "2026-12-07",
+      "updatedAt": "2026-12-05T16:50:20Z",
+      "items": [
+        {
+          "title": "Portable plugins land on the native app",
+          "summary": "A cross-platform plugin runtime now installs packages without a restart, with declarative UI, toolbar and shortcut contributions, popups, data-only theme tokens, canvas input, and a host-mediated network capability.",
+          "link": "https://github.com/logseq/logseq/pull/14907",
+          "priority": 1
+        },
+        {
+          "title": "Slash commands create live tldraw and Excalidraw boards",
+          "summary": "/tldraw and /excalidraw create whiteboard asset blocks with a live webview preview, using the new webview-island plugin bridge.",
+          "link": "https://github.com/logseq/logseq/pull/14977",
+          "priority": 2
+        },
+        {
+          "title": "Windows native desktop host comes online",
+          "summary": "The experimental SDL3 host now packages for Windows x64, with follow-up fixes for graph restore, import, zoom, and other host regressions.",
+          "link": "https://github.com/logseq/logseq/pull/14244",
+          "priority": 3
+        },
+        {
+          "title": "Native accessibility for the block editor",
+          "summary": "macOS exposes editor text, caret, and selection through AppKit, and Linux publishes the same live model over AT-SPI.",
+          "link": "https://github.com/logseq/logseq/pull/14243",
+          "priority": 4
+        },
+        {
+          "title": "Image lightboxes zoom, pinch, and pan",
+          "summary": "Native image lightboxes now zoom with controls or a pinch gesture, show an image counter, and pan when zoomed in, matching PhotoSwipe.",
+          "link": "https://github.com/logseq/logseq/pull/14208",
+          "priority": 5
+        },
+        {
+          "title": "Native window chrome and content zoom",
+          "summary": "The native app gains application content zoom, Always on Top, mouse back/forward history, and previously missing macOS menu commands.",
+          "link": "https://github.com/logseq/logseq/pull/14498",
+          "priority": 6
+        },
+        {
+          "title": "File-graph imports are more reliable",
+          "summary": "File-to-DB import isolates per-file failures, can be cancelled mid-run, and uses real filesystem paths so directory picks no longer scan as empty.",
+          "link": "https://github.com/logseq/logseq/pull/15012",
+          "priority": 7
+        },
+        {
+          "title": "Sync, RTC, and graph-deletion hardening",
+          "summary": "Long E2EE block text no longer overflows, page titles update when a peer renames, graph deletion is limited to managers, and sync 500s no longer leak internal errors.",
+          "link": "https://github.com/logseq/logseq/pull/14210",
+          "priority": 8
+        },
+        {
+          "title": "Native property, query, and export parity",
+          "summary": "Page properties can be drag-reordered, positioned and date properties show correctly, query and gallery views catch up, and HTML, EDN, Markdown, and OPML exports match master more closely.",
+          "link": "https://github.com/logseq/logseq/pull/15031",
+          "priority": 9
+        },
+        {
+          "title": "Numbered lists, dates, and journal scrolling",
+          "summary": "Numbered lists create, renumber, and undo correctly, the date picker accepts natural-language dates, and journal scroll windowing no longer blanks tall blocks.",
+          "link": "https://github.com/logseq/logseq/pull/15024",
+          "priority": 10
+        }
+      ]
+    },
+    {
       "weekStart": "2026-11-24",
       "weekEnd": "2026-11-30",
       "updatedAt": "2026-11-28T16:53:41Z",
