@@ -1,6 +1,73 @@
 {
   "weeks": [
     {
+      "weekStart": "2026-12-08",
+      "weekEnd": "2026-12-14",
+      "updatedAt": "2026-12-12T16:55:26Z",
+      "items": [
+        {
+          "title": "Global Quick Capture on macOS",
+          "summary": "Command–Shift–L opens a compact, draggable capture panel for the most recently active graph while Logseq Native is running, and the shortcut can be changed in the keymap settings.",
+          "link": "https://github.com/logseq/logseq/pull/15173",
+          "priority": 1
+        },
+        {
+          "title": "RTC sync recovery and journal coverage",
+          "summary": "Sync commits contiguous journal coverage, recovers uploads after reconnects, and checks checksums and snapshots; open journals also pick up blocks pulled together with a migration.",
+          "link": "https://github.com/logseq/logseq/pull/15091",
+          "priority": 2
+        },
+        {
+          "title": "Native vector PDF export",
+          "summary": "Graph pages export to paginated A4 or Letter PDFs with selectable text, without a plugin, by replaying the native scene.",
+          "link": "https://github.com/logseq/logseq/pull/15090",
+          "priority": 3
+        },
+        {
+          "title": "Portable plugins gain inline renderers, drag, and media",
+          "summary": "The plugin host added inline macro renderer slots, link-hover events, generic drag and drop, clipboard and toast actions, and a media playback node for ported plugins.",
+          "link": "https://github.com/logseq/logseq/pull/15030",
+          "priority": 4
+        },
+        {
+          "title": "Nested pages survive move, delete, and recycle",
+          "summary": "Moving, deleting, or recycling a block now stops at nested pages, so their content is no longer moved to another page or deleted along with the parent.",
+          "link": "https://github.com/logseq/logseq/pull/15099",
+          "priority": 5
+        },
+        {
+          "title": "Named Journal bots in the CLI",
+          "summary": "bot listen runs one named listener per Bot page and handles journal requests and TODO follow-ups, with a default or cloud agent backend.",
+          "link": "https://github.com/logseq/logseq/pull/14398",
+          "priority": 6
+        },
+        {
+          "title": "Faster native page opens",
+          "summary": "Page hydration runs concurrently, initial property work is smaller, and reference counts are fetched in batches, cutting native page-open latency.",
+          "link": "https://github.com/logseq/logseq/pull/15107",
+          "priority": 7
+        },
+        {
+          "title": "Export parity across Markdown, HTML, and OPML",
+          "summary": "Exports keep property drawers, inline math, image asset links, and continuation paragraphs more faithfully, and HTML exports can be copied as rich text.",
+          "link": "https://github.com/logseq/logseq/pull/15153",
+          "priority": 8
+        },
+        {
+          "title": "Query builder, grouping, and gallery views",
+          "summary": "Folded queries can open the visual builder without layout jumps, grouped lists count and label rows correctly, and gallery sizing and covers behave more consistently.",
+          "link": "https://github.com/logseq/logseq/pull/15187",
+          "priority": 9
+        },
+        {
+          "title": "Property visibility and editing polish",
+          "summary": "Hidden properties can be disclosed per block, property drag and visibility menus stay usable, and schema tables place tags and empty cells more consistently.",
+          "link": "https://github.com/logseq/logseq/pull/15039",
+          "priority": 10
+        }
+      ]
+    },
+    {
       "weekStart": "2026-12-01",
       "weekEnd": "2026-12-07",
       "updatedAt": "2026-12-05T16:50:20Z",
