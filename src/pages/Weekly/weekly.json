@@ -1,6 +1,73 @@
 {
   "weeks": [
     {
+      "weekStart": "2026-12-15",
+      "weekEnd": "2026-12-21",
+      "updatedAt": "2026-12-19T16:54:53Z",
+      "items": [
+        {
+          "title": "Electron desktop retired in favor of the native LUI app",
+          "summary": "Removed the Electron main process, preload bridge, and legacy CLJS desktop packaging now that desktop ships the native host; Linux also gains Secret Service credential storage and ARM64/nightly install support.",
+          "link": "https://github.com/logseq/logseq/pull/15390",
+          "priority": 1
+        },
+        {
+          "title": "Native desktop HTTP and MCP server",
+          "summary": "Added an authenticated desktop HTTP API and Streamable HTTP MCP server without Electron or Node, alongside new MCP operations for inserting block trees and moving blocks with transaction-time positioning.",
+          "link": "https://github.com/logseq/logseq/pull/15293",
+          "priority": 2
+        },
+        {
+          "title": "Native SQLite vector search",
+          "summary": "Added a sqlite-vec sidecar vector index and OpenAI-compatible embedding client in the native desktop worker, and ensured the embedding server shuts down cleanly on app exit.",
+          "link": "https://github.com/logseq/logseq/pull/15306",
+          "priority": 3
+        },
+        {
+          "title": "Dedicated native Settings window and persistent Quick Capture",
+          "summary": "Redesigned Settings and shortcuts into a dedicated native window with search and theme previews, launched windows on demand, and kept macOS Quick Capture available via a launchd listener even after quit.",
+          "link": "https://github.com/logseq/logseq/pull/15376",
+          "priority": 4
+        },
+        {
+          "title": "Sync encryption choice, snapshot repair, and asset cleanup",
+          "summary": "Uploading a local graph to Logseq Sync now lets you choose whether to enable encryption; sync also avoids repeated snapshot repairs, removes deleted assets from storage, and trusts system CAs in desktop workers.",
+          "link": "https://github.com/logseq/logseq/pull/15368",
+          "priority": 5
+        },
+        {
+          "title": "Major native rendering and DB performance pass",
+          "summary": "Landed dozens of native LUI layout, text measurement, Transit decoding, and bitmap-bounding optimizations, plus streaming DB snapshot imports, query deadlines, and lower journal scrolling memory use.",
+          "link": "https://github.com/logseq/logseq/pull/15190",
+          "priority": 6
+        },
+        {
+          "title": "Transaction-based undo and redo",
+          "summary": "Refactored undo and redo to invert committed transactions directly, simplifying history state and guarding user undo/redo against conflicting graph changes.",
+          "link": "https://github.com/logseq/logseq/pull/15215",
+          "priority": 7
+        },
+        {
+          "title": "QuickJS plugin schema APIs, transaction hooks, and canvas zoom",
+          "summary": "Exposed native tags, property definitions, and DB.onChanged/DB.onBlockChanged hooks to QuickJS plugins, added opt-in host-native canvas zoom and viewport projection, and tightened runtime budgets and SDK typechecking.",
+          "link": "https://github.com/logseq/logseq/pull/15301",
+          "priority": 8
+        },
+        {
+          "title": "CodeMirror 6 for web editors and outliner UX polish",
+          "summary": "Migrated the web code editor to CodeMirror 6 with a wrap toggle, added colon-triggered emoji suggestions, Chinese bracket reference support, math in page/block labels, and smoother pinned tables and PDF annotations.",
+          "link": "https://github.com/logseq/logseq/pull/15207",
+          "priority": 9
+        },
+        {
+          "title": "Scheduled CLI bot tasks with linked Journal results",
+          "summary": "Users can schedule recurring or one-off work for named bots from Journal blocks or logseq bot scheduled, with bot listen claiming due tasks and publishing linked results back to the journal.",
+          "link": "https://github.com/logseq/logseq/pull/15216",
+          "priority": 10
+        }
+      ]
+    },
+    {
       "weekStart": "2026-12-08",
       "weekEnd": "2026-12-14",
       "updatedAt": "2026-12-12T16:55:26Z",
@@ -820,31 +887,6 @@
           "summary": "Convert markdown headings into DB heading metadata on import, and honor default home in HTML export.",
           "link": "https://github.com/logseq/logseq/pull/13275",
           "priority": 8
-        }
-      ]
-    },
-    {
-      "weekStart": "2026-09-08",
-      "weekEnd": "2026-09-14",
-      "updatedAt": "2026-09-22T15:30:00Z",
-      "items": [
-        {
-          "title": "Faster file-graph import",
-          "summary": "Optimized the file graph import path and preserved mention timestamps, icons, and PDF annotations more reliably.",
-          "link": "https://github.com/logseq/logseq/pull/13130",
-          "priority": 1
-        },
-        {
-          "title": "Page rename and delete edge cases",
-          "summary": "Update linking page mirrors on rename, tag Recycle as Page so File→DB deletes work, and load breadcrumbs on demand.",
-          "link": "https://github.com/logseq/logseq/pull/13147",
-          "priority": 2
-        },
-        {
-          "title": "Property and shortcut polish",
-          "summary": "URL property editor UX, default Task status icons, shared default shortcuts when resetting, and Contents from the right-sidebar menu.",
-          "link": "https://github.com/logseq/logseq/pull/13186",
-          "priority": 3
         }
       ]
     }
