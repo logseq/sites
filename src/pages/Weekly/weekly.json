@@ -1,6 +1,73 @@
 {
   "weeks": [
     {
+      "weekStart": "2026-12-22",
+      "weekEnd": "2026-12-28",
+      "updatedAt": "2026-12-26T16:55:27Z",
+      "items": [
+        {
+          "title": "Workspace tabs and smoother navigation",
+          "summary": "Added workspace tabs across web and native with active tab highlighting, overflow handling, middle-click PDF tab opening, and new-window link support, alongside restored scroll positions on history navigation and keyboard-accessible sidebar rows.",
+          "link": "https://github.com/logseq/logseq/pull/15415",
+          "priority": 1
+        },
+        {
+          "title": "New importers for Notion, Roam Research, and Workflowy",
+          "summary": "Added importers for Notion Markdown/CSV archives, Roam Research JSON graphs, and Workflowy OPML outlines, redesigned source selection with app logos, and sped up Markdown imports and streaming ZIP/SQLite backups.",
+          "link": "https://github.com/logseq/logseq/pull/15568",
+          "priority": 2
+        },
+        {
+          "title": "Redesigned query builder and interactive table views",
+          "summary": "Rebuilt query builder filters with nested groups, added live column resizing, double-click auto-fit, drag-to-reorder previews, and horizontal scrollbars for overflowing tables, plus in-place view tab renaming and reordering.",
+          "link": "https://github.com/logseq/logseq/pull/15546",
+          "priority": 3
+        },
+        {
+          "title": "Linux Quick Capture, Omarchy theming, and Wayland polish",
+          "summary": "Linux desktop gained a global Quick Capture shortcut, automatic Omarchy color palette following, GNOME Wayland window controls, responsive GTK 3 file pickers, and bundled libpng/libjpeg-turbo image decoding.",
+          "link": "https://github.com/logseq/logseq/pull/15549",
+          "priority": 4
+        },
+        {
+          "title": "Native page-open, scrolling, and worker performance pass",
+          "summary": "Landed a broad wave of native LUI, SQLite, and worker optimizations—cutting page-open latency, smoothing scrolling, caching parameterized statements and text flow geometry, and trimming allocations across search and serialization.",
+          "link": "https://github.com/logseq/logseq/pull/15907",
+          "priority": 5
+        },
+        {
+          "title": "Smarter Cmd-K search ranking and unlinked mentions",
+          "summary": "Improved Cmd-K recall with tiered ranking that prioritizes page names and aliases before body and file hits, added native toolbar indexing progress, and fixed unlinked mention matching across aliases and index batches.",
+          "link": "https://github.com/logseq/logseq/pull/15585",
+          "priority": 6
+        },
+        {
+          "title": "Sync checksum verification and asset recovery",
+          "summary": "Hardened Logseq Sync by verifying checksum mismatches before replacing local graphs, recovering missing assets from checksum donors, backing off failing asset uploads and downloads, and handling native WebSocket pings and close frames.",
+          "link": "https://github.com/logseq/logseq/pull/15488",
+          "priority": 7
+        },
+        {
+          "title": "Editor, properties, and macOS Cocoa editing polish",
+          "summary": "Added macOS Cocoa and Control editing shortcuts in native text and command search, introduced a Show task history toggle and automatic backup switch in desktop settings, and refined inline references, math previews, and property menus.",
+          "link": "https://github.com/logseq/logseq/pull/15617",
+          "priority": 8
+        },
+        {
+          "title": "CLI schema support for tag extends and property classes",
+          "summary": "Extended the CLI to support tag inheritance, property classes, and full property type choices, resolved page names and aliases for typed property values, and kept Cognito OAuth working with custom HTTP bases.",
+          "link": "https://github.com/logseq/logseq/pull/15869",
+          "priority": 9
+        },
+        {
+          "title": "Unified native plugin SDK and shared OCaml core",
+          "summary": "Single-sourced plugin SDK utilities, write defaults, and code-editor option semantics across web and native, routed desktop HTTP requests through the SDK, and aligned native profile storage and local plugin asset loading.",
+          "link": "https://github.com/logseq/logseq/pull/15439",
+          "priority": 10
+        }
+      ]
+    },
+    {
       "weekStart": "2026-12-15",
       "weekEnd": "2026-12-21",
       "updatedAt": "2026-12-19T16:54:53Z",
@@ -832,61 +899,6 @@
           "summary": "Only normal pages move into Library with correct namespace roots, and Electron /mcp works from browser-based MCP clients.",
           "link": "https://github.com/logseq/logseq/pull/13397",
           "priority": 10
-        }
-      ]
-    },
-    {
-      "weekStart": "2026-09-15",
-      "weekEnd": "2026-09-21",
-      "updatedAt": "2026-09-22T15:30:00Z",
-      "items": [
-        {
-          "title": "Faster DB graph scans",
-          "summary": "Cut several O(graph) paths in views, journals, refs, and startup revision checks so larger graphs stay responsive.",
-          "link": "https://github.com/logseq/logseq/pull/13347",
-          "priority": 1
-        },
-        {
-          "title": "Snappier block editing",
-          "summary": "Stopped re-rendering the editor box on every keystroke and sized the textarea with CSS field-sizing where supported.",
-          "link": "https://github.com/logseq/logseq/pull/13211",
-          "priority": 2
-        },
-        {
-          "title": "More reliable DB worker",
-          "summary": "Moved lock ownership to SQLite and keep the worker healthy across system sleep so graphs do not get stuck after idle.",
-          "link": "https://github.com/logseq/logseq/pull/13302",
-          "priority": 3
-        },
-        {
-          "title": "Library and sidebar polish",
-          "summary": "Hide library blocks, collapse nested pages more cleanly, and refresh favorites after drag-and-drop reorder.",
-          "link": "https://github.com/logseq/logseq/pull/13349",
-          "priority": 4
-        },
-        {
-          "title": "Property paste and undo fixes",
-          "summary": "Copy and paste text property values as blocks, restore property values after undo, and keep child page content on selection delete.",
-          "link": "https://github.com/logseq/logseq/pull/13324",
-          "priority": 5
-        },
-        {
-          "title": "Query and table view fixes",
-          "summary": "Fixed query result views and set-literal editing, restored property columns, and sped up DB table scrolling.",
-          "link": "https://github.com/logseq/logseq/pull/13318",
-          "priority": 6
-        },
-        {
-          "title": "CLI and Windows build fixes",
-          "summary": "Added force-remove page, username/password login, and fixed Windows vite/bundle and state-phase build issues.",
-          "link": "https://github.com/logseq/logseq/pull/13331",
-          "priority": 7
-        },
-        {
-          "title": "Import and publishing fixes",
-          "summary": "Convert markdown headings into DB heading metadata on import, and honor default home in HTML export.",
-          "link": "https://github.com/logseq/logseq/pull/13275",
-          "priority": 8
         }
       ]
     }
